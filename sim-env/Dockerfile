@@ -107,6 +107,14 @@ RUN apt-get update && apt-get install -y --no-install-recommends libdebuginfod1 
  && rm -rf /var/lib/apt/lists/* \
  && ! ldd /opt/ardupilot_gazebo/build/libGstCameraPlugin.so | grep -q "not found"
 
+# ROS 2 <-> Gazebo Harmonic bridge: camera images, lidar scans and joint states
+# on ROS 2 topics (the "gzharmonic" packages are the Harmonic build for Humble).
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        ros-humble-ros-gzharmonic-bridge \
+        ros-humble-ros-gzharmonic-image \
+        ros-humble-ros-gzharmonic-interfaces \
+ && rm -rf /var/lib/apt/lists/*
+
 COPY scripts/ /opt/sim/
 # Strip CRLF in case the folder was edited/copied on Windows
 RUN sed -i 's/\r$//' /opt/sim/*.sh \
@@ -118,7 +126,8 @@ RUN gz sim --versions >/dev/null \
  && test -f /opt/ardupilot_gazebo/build/libArduPilotPlugin.so \
  && test -x /opt/ardupilot/build/sitl/bin/arducopter \
  && python3 -c "import gz.transport13, gz.msgs10, cv2, numpy" \
- && source /opt/ros/humble/setup.bash && ros2 pkg prefix mavros >/dev/null
+ && source /opt/ros/humble/setup.bash && ros2 pkg prefix mavros >/dev/null \
+ && ros2 pkg prefix ros_gz_bridge >/dev/null
 
 WORKDIR /workspace
 CMD ["bash"]
