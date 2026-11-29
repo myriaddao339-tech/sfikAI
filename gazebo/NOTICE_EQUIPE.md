@@ -8,12 +8,14 @@ Il faut Docker et l'image `sim-env` du dépôt `sfikAI`. Toutes les commandes se
 L'image a reçu un ajout : le pont entre Gazebo et ROS 2. Sans lui, pas d'image caméra ni de distance sur ROS 2.
 
 ```bash
-cd sfikAI
+cd sfikAI                                # pas encore le dépôt ? git clone https://github.com/myriaddao339-tech/sfikAI.git
 git pull
 git switch feat/sim-env-ros-gz-bridge    # inutile une fois la branche fusionnée dans main
 cd sim-env
 ./sim.sh build
 ```
+
+Si tu avais déjà construit l'image, Docker ne refait que la nouvelle étape (quelques minutes). Sinon, compte 30 à 50 minutes.
 
 ## 2. Récupérer ce dossier
 
@@ -61,4 +63,14 @@ export GZ_SIM_RESOURCE_PATH=/chemin/vers/gazebo/models:$GZ_SIM_RESOURCE_PATH
 
 Lance ensuite ArduPilot SITL avec le fichier `params/sfika7.parm` (voir `launch/sfika7.sh` pour la commande exacte).
 
-Le détail (hypothèses, résultats des tests, comment refaire le modèle) est dans `README_gazebo.md`.
+## 7. Refaire le modèle quand le 3D change (pôle hardware seulement)
+
+Inutile pour lancer la simulation. Il faut FreeCAD sous Windows et le dossier du modèle 3D (`Sfika7p\v0.9\`), qui n'est **pas** dans ce dépôt : indique son chemin avec `-Source` et `-Controles`. Dans PowerShell, depuis le dossier `gazebo` :
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\regenerer.ps1 -Source "C:\chemin\vers\Sfika7p\v0.9\sfika7_v09.py" -Controles "C:\chemin\vers\Sfika7p\v0.9\controles_v0.9.json"
+```
+
+Puis, dans le terminal Ubuntu, `./tests/valider.sh` revérifie tout en simulation (environ 25 minutes).
+
+Le détail (hypothèses, résultats des tests) est dans `README_gazebo.md`.
