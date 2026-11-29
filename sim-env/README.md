@@ -6,6 +6,7 @@ Une image Docker prête à l'emploi pour simuler un drone ArduPilot :
 |---|---|
 | OS | Ubuntu 22.04 (image `osrf/ros:humble-desktop`) |
 | ROS 2 | Humble + **MAVROS** (+ `cv_bridge`, `image_transport`) |
+| Pont ROS 2 ↔ Gazebo | `ros_gz_bridge`, `ros_gz_image` (paquets `ros-humble-ros-gzharmonic-*`) |
 | Gazebo | **Harmonic** (gz-sim 8) + bindings Python `gz.transport13` / `gz.msgs10` |
 | ArduPilot | **SITL Copter**, commit épinglé `9bbfed9c91` |
 | Plugin | `ardupilot_gazebo`, commit épinglé `082a0fe` |

@@ -1,0 +1,238 @@
+{
+ "modele": "LiftDrag (3 elements par rotor) + ArduPilotPlugin VELOCITY",
+ "banc": {
+  "source": "https://rcdrone.top/products/src-mad-622-bsc-2807-fpv-drone-motor",
+  "recoupement": "identique à la copie v0.8"
+ },
+ "kT_N_s2": 4.980554686816648e-06,
+ "kQ_Nm_s2": 7.008014628484912e-08,
+ "rapport_couple_poussee_m": 0.014070751290081965,
+ "liftdrag": {
+  "a0": 0.23793,
+  "cla": 2.2137,
+  "cda": 0.4672,
+  "area": 0.0011576,
+  "air_density": 1.225,
+  "r_cp": 0.066675,
+  "alpha_stall": 1.4,
+  "cla_stall": 0.0,
+  "cda_stall": 0.0,
+  "cma": 0.0
+ },
+ "commande": {
+  "multiplier": 2791.0,
+  "offset": 0.0,
+  "servo_min": 1000,
+  "servo_max": 2000,
+  "p_gain": 0.01,
+  "cmd_max": 0.3335,
+  "cmd_min": -0.3335,
+  "damping": 0.0
+ },
+ "plafond": {
+  "courant_A": 40.0,
+  "puissance_par_moteur_W": 166.0,
+  "poussee_par_moteur_g": 784,
+  "regime_banc_tr_min": 11824,
+  "regime_modele_rad_s": 1242.2,
+  "poussee_poids": {
+   "reco": 2.66,
+   "olpha": 2.66
+  },
+  "poussee_poids_banc_sans_limite": {
+   "reco": 8.11,
+   "olpha": 8.1
+  }
+ },
+ "stationnaire": {
+  "reco": {
+   "poussee_g": 294.5,
+   "regime_rad_s": 761.5,
+   "regime_tr_min": 7272,
+   "gaz": 0.2728,
+   "couple_Nm": 0.0406,
+   "puissance_meca_W": 30.9,
+   "erreur_statique_rad_s": 4.1,
+   "mot_thst_hover": 0.296
+  },
+  "olpha": {
+   "poussee_g": 294.7,
+   "regime_rad_s": 761.7,
+   "regime_tr_min": 7274,
+   "gaz": 0.2729,
+   "couple_Nm": 0.0407,
+   "puissance_meca_W": 31.0,
+   "erreur_statique_rad_s": 4.1,
+   "mot_thst_hover": 0.296
+  }
+ },
+ "ardupilot": {
+  "MOT_PWM_MIN": 1000,
+  "MOT_PWM_MAX": 2000,
+  "MOT_SPIN_ARM": 0.1,
+  "MOT_SPIN_MIN": 0.15,
+  "MOT_SPIN_MAX": 0.445,
+  "MOT_THST_EXPO": 0.496,
+  "MOT_THST_HOVER": 0.296,
+  "MOT_BAT_CURR_MAX": 40.0,
+  "BATT_CAPACITY": 4000,
+  "SIM_BATT_VOLTAGE": 21.6
+ },
+ "rotor": {
+  "inertie_izz_kgm2": 2.218885956173122e-05,
+  "temps_reponse_petit_signal_s": 0.0022,
+  "temps_stationnaire_vers_plafond_s": 0.047
+ },
+ "hypotheses": {
+  "rho": 1.225,
+  "r_cp_fraction": 0.75,
+  "esc_sans_pertes": true,
+  "courant_a_vide_constant": 1.06,
+  "pas_physique_s": 0.001
+ },
+ "table": [
+  {
+   "gaz": 30,
+   "regime_banc": 8279,
+   "poussee_banc_g": 375,
+   "poussee_modele_au_regime_banc_g": 382,
+   "ecart_poussee_pct": 1.8,
+   "regime_modele": 7996,
+   "ecart_regime_pct": -3.4,
+   "couple_estime_Nm": 0.0506,
+   "rendement_moteur": 0.79,
+   "utile": true,
+   "au_dessus_du_plafond": false
+  },
+  {
+   "gaz": 35,
+   "regime_banc": 9429,
+   "poussee_banc_g": 500,
+   "poussee_modele_au_regime_banc_g": 495,
+   "ecart_poussee_pct": -1.0,
+   "regime_modele": 9328,
+   "ecart_regime_pct": -1.1,
+   "couple_estime_Nm": 0.0685,
+   "rendement_moteur": 0.81,
+   "utile": true,
+   "au_dessus_du_plafond": false
+  },
+  {
+   "gaz": 40,
+   "regime_banc": 10575,
+   "poussee_banc_g": 618,
+   "poussee_modele_au_regime_banc_g": 623,
+   "ecart_poussee_pct": 0.8,
+   "regime_modele": 10661,
+   "ecart_regime_pct": 0.8,
+   "couple_estime_Nm": 0.0837,
+   "rendement_moteur": 0.82,
+   "utile": true,
+   "au_dessus_du_plafond": false
+  },
+  {
+   "gaz": 45,
+   "regime_banc": 11803,
+   "poussee_banc_g": 780,
+   "poussee_modele_au_regime_banc_g": 776,
+   "ecart_poussee_pct": -0.5,
+   "regime_modele": 11994,
+   "ecart_regime_pct": 1.6,
+   "couple_estime_Nm": 0.1098,
+   "rendement_moteur": 0.82,
+   "utile": true,
+   "au_dessus_du_plafond": true
+  },
+  {
+   "gaz": 50,
+   "regime_banc": 12888,
+   "poussee_banc_g": 969,
+   "poussee_modele_au_regime_banc_g": 925,
+   "ecart_poussee_pct": -4.5,
+   "regime_modele": 13326,
+   "ecart_regime_pct": 3.4,
+   "couple_estime_Nm": 0.1314,
+   "rendement_moteur": 0.82,
+   "utile": false,
+   "au_dessus_du_plafond": true
+  },
+  {
+   "gaz": 55,
+   "regime_banc": 13978,
+   "poussee_banc_g": 1159,
+   "poussee_modele_au_regime_banc_g": 1088,
+   "ecart_poussee_pct": -6.1,
+   "regime_modele": 14659,
+   "ecart_regime_pct": 4.9,
+   "couple_estime_Nm": 0.1549,
+   "rendement_moteur": 0.82,
+   "utile": false,
+   "au_dessus_du_plafond": true
+  },
+  {
+   "gaz": 60,
+   "regime_banc": 14911,
+   "poussee_banc_g": 1317,
+   "poussee_modele_au_regime_banc_g": 1238,
+   "ecart_poussee_pct": -6.0,
+   "regime_modele": 15992,
+   "ecart_regime_pct": 7.2,
+   "couple_estime_Nm": 0.1814,
+   "rendement_moteur": 0.82,
+   "utile": false,
+   "au_dessus_du_plafond": true
+  },
+  {
+   "gaz": 70,
+   "regime_banc": 16506,
+   "poussee_banc_g": 1613,
+   "poussee_modele_au_regime_banc_g": 1517,
+   "ecart_poussee_pct": -5.9,
+   "regime_modele": 18657,
+   "ecart_regime_pct": 13.0,
+   "couple_estime_Nm": 0.2319,
+   "rendement_moteur": 0.81,
+   "utile": false,
+   "au_dessus_du_plafond": true
+  },
+  {
+   "gaz": 80,
+   "regime_banc": 17843,
+   "poussee_banc_g": 1893,
+   "poussee_modele_au_regime_banc_g": 1773,
+   "ecart_poussee_pct": -6.3,
+   "regime_modele": 21322,
+   "ecart_regime_pct": 19.5,
+   "couple_estime_Nm": 0.2821,
+   "rendement_moteur": 0.8,
+   "utile": false,
+   "au_dessus_du_plafond": true
+  },
+  {
+   "gaz": 90,
+   "regime_banc": 18969,
+   "poussee_banc_g": 2237,
+   "poussee_modele_au_regime_banc_g": 2004,
+   "ecart_poussee_pct": -10.4,
+   "regime_modele": 23987,
+   "ecart_regime_pct": 26.5,
+   "couple_estime_Nm": 0.3418,
+   "rendement_moteur": 0.78,
+   "utile": false,
+   "au_dessus_du_plafond": true
+  },
+  {
+   "gaz": 100,
+   "regime_banc": 19721,
+   "poussee_banc_g": 2388,
+   "poussee_modele_au_regime_banc_g": 2166,
+   "ecart_poussee_pct": -9.3,
+   "regime_modele": 26653,
+   "ecart_regime_pct": 35.1,
+   "couple_estime_Nm": 0.3936,
+   "rendement_moteur": 0.77,
+   "utile": false,
+   "au_dessus_du_plafond": true
+  }
+ ]
+}

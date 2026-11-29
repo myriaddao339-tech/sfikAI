@@ -15,3 +15,8 @@ cd sfikAI/sim-env
 ```
 
 Installation de Docker, commandes et dépannage : voir [`sim-env/README.md`](sim-env/README.md).
+
+## Drones simulés
+
+Les modèles Gazebo du Sfika 7″ (Reco et Olpha) sont dans [`gazebo/`](gazebo/NOTICE_EQUIPE.md) :
+notice rapide dans `gazebo/NOTICE_EQUIPE.md`, détail dans `gazebo/README_gazebo.md`.

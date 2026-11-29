@@ -1,0 +1,140 @@
+{
+ "identifiants": {
+  "reco": {
+   "sysid": 1,
+   "port": 14555
+  },
+  "olpha": {
+   "sysid": 2,
+   "port": 14565
+  }
+ },
+ "altitudes_m": {
+  "reco": 14.78,
+  "olpha": 9.77
+ },
+ "reco_sur_la_cible": {
+  "cible": "valise",
+  "telemetre_voit": "valise",
+  "telemetre_attendu_m": 14.723,
+  "telemetre_mesure_m": 14.719
+ },
+ "olpha_sur_la_cible": {
+  "reco_xyz": [
+   -2.01,
+   11.99,
+   15.0
+  ],
+  "olpha_xyz": [
+   4.01,
+   12.0,
+   10.0
+  ],
+  "ecart_olpha_cible_m": 0.01,
+  "ecart_horizontal_reco_olpha_m": 6.01
+ },
+ "stationnaire": {
+  "reco": {
+   "roulis_deg": {
+    "moyenne": 0.012,
+    "ecart_type": 0.067,
+    "mini": -0.127,
+    "maxi": 0.472
+   },
+   "tangage_deg": {
+    "moyenne": 0.002,
+    "ecart_type": 0.123,
+    "mini": -0.273,
+    "maxi": 0.287
+   },
+   "vitesse_lacet_deg_s": {
+    "moyenne": 0.019,
+    "ecart_type": 0.175,
+    "mini": -0.4,
+    "maxi": 0.442
+   },
+   "altitude_m": {
+    "moyenne": 14.919,
+    "ecart_type": 0.003,
+    "mini": 14.91,
+    "maxi": 14.92
+   },
+   "pwm_moteurs": [
+    1276,
+    1272,
+    1276,
+    1273
+   ],
+   "regime_rotors_rad_s": [
+    766.6,
+    755.8,
+    765.1,
+    757.5
+   ],
+   "regime_moyen_tr_min": 7269
+  },
+  "olpha": {
+   "roulis_deg": {
+    "moyenne": 0.002,
+    "ecart_type": 0.045,
+    "mini": -0.108,
+    "maxi": 0.117
+   },
+   "tangage_deg": {
+    "moyenne": -0.001,
+    "ecart_type": 0.132,
+    "mini": -0.328,
+    "maxi": 0.501
+   },
+   "vitesse_lacet_deg_s": {
+    "moyenne": 0.017,
+    "ecart_type": 0.218,
+    "mini": -0.522,
+    "maxi": 0.526
+   },
+   "altitude_m": {
+    "moyenne": 9.919,
+    "ecart_type": 0.003,
+    "mini": 9.91,
+    "maxi": 9.92
+   },
+   "pwm_moteurs": [
+    1276,
+    1273,
+    1274,
+    1274
+   ],
+   "regime_rotors_rad_s": [
+    765.0,
+    757.9,
+    761.8,
+    761.0
+   ],
+   "regime_moyen_tr_min": 7271
+  }
+ },
+ "facteur_temps_reel": 0.64,
+ "topics_ros2": [
+  "/sfika7_olpha/camera/camera_info",
+  "/sfika7_olpha/camera/image",
+  "/sfika7_olpha/joint_state",
+  "/sfika7_reco/camera/camera_info",
+  "/sfika7_reco/camera/image",
+  "/sfika7_reco/joint_state",
+  "/sfika7_reco/tof/range",
+  "/sfika7_reco/tof/scan"
+ ],
+ "retour": {
+  "sfika7_reco": {
+   "pose_et_desarme": true,
+   "ecart_au_depart_m": 0.02,
+   "z": 0.085
+  },
+  "sfika7_olpha": {
+   "pose_et_desarme": true,
+   "ecart_au_depart_m": 0.01,
+   "z": 0.085
+  }
+ },
+ "verdict": true
+}
