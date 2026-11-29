@@ -1,0 +1,76 @@
+{
+ "drone": "sfika7_olpha",
+ "attendu": {
+  "regime_tr_min": 7274,
+  "regime_rad_s": 761.7,
+  "gaz": 0.2729
+ },
+ "sysid": 2,
+ "frame": [
+  1.0,
+  1.0
+ ],
+ "mot_spin_max": 0.4449999928474426,
+ "altitude_atteinte_m": 14.78,
+ "stationnaire": {
+  "roulis_deg": {
+   "moyenne": 0.0,
+   "ecart_type": 0.017,
+   "mini": -0.042,
+   "maxi": 0.036
+  },
+  "tangage_deg": {
+   "moyenne": -0.0,
+   "ecart_type": 0.013,
+   "mini": -0.032,
+   "maxi": 0.033
+  },
+  "vitesse_lacet_deg_s": {
+   "moyenne": 0.05,
+   "ecart_type": 0.214,
+   "mini": -0.414,
+   "maxi": 0.516
+  },
+  "altitude_m": {
+   "moyenne": 14.999,
+   "ecart_type": 0.013,
+   "mini": 14.85,
+   "maxi": 15.06
+  },
+  "pwm_moteurs": [
+   1275,
+   1273,
+   1274,
+   1274
+  ],
+  "regime_rotors_rad_s": [
+   764.9,
+   757.9,
+   761.7,
+   761.1
+  ],
+  "regime_moyen_tr_min": 7271,
+  "ecart_regime_pct": -0.0,
+  "gaz_mesure": 0.274
+ },
+ "mot_thst_hover_appris": 0.28544941544532776,
+ "facteur_temps_reel": 0.96,
+ "mission": {
+  "points": 4,
+  "atteints": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "altitude_min_m": 14.94,
+  "altitude_max_m": 15.03
+ },
+ "rtl_pose_et_desarme": true,
+ "pose_finale": {
+  "x": 3.0,
+  "y": 0.0,
+  "z": 0.085
+ },
+ "verdict": true
+}

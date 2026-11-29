@@ -1,0 +1,38 @@
+# Sfika 7 pouces - parametres ArduPilot pour la simulation (genere par scripts/03_generer_sdf.py).
+# A charger APRES copter.parm (defauts SITL). Ce ne sont pas les reglages du vrai drone.
+# --- cadre : quad X, ordre des moteurs ArduPilot
+FRAME_CLASS 1
+FRAME_TYPE 1
+# --- moteurs : valeurs issues du calage sur le banc (donnees/calage_rotors.md)
+MOT_PWM_MIN 1000
+MOT_PWM_MAX 2000
+MOT_SPIN_ARM 0.1
+MOT_SPIN_MIN 0.15
+# plafond de regime = limite de courant de 40 A (SITL ne recoit pas le courant de Gazebo)
+MOT_SPIN_MAX 0.445
+MOT_THST_EXPO 0.496
+MOT_THST_HOVER 0.296
+# --- batterie : pack 6S1P 4000 mAh, 10C
+BATT_MONITOR 4
+BATT_CAPACITY 4000
+MOT_BAT_CURR_MAX 40
+SIM_BATT_VOLTAGE 21.6
+SIM_BATT_CAP_AH 4
+# compensation de tension desactivee : le rotor simule ne depend pas de la tension (copter.parm la regle pour un pack 3S)
+MOT_BAT_VOLT_MAX 0
+MOT_BAT_VOLT_MIN 0
+# --- servo de la camera sur la sortie 5 : inclinaison de nacelle, 0 = horizontale, -90 = verticale vers le bas
+# MNT1_DEFLT_MODE 2 = pilotage par MAVLink (le Pi ou la station sol) ; au demarrage la camera est horizontale
+MNT1_TYPE 1
+MNT1_DEFLT_MODE 2
+MNT1_PITCH_MIN -90
+MNT1_PITCH_MAX 0
+MNT1_ROLL_MIN 0
+MNT1_ROLL_MAX 0
+MNT1_YAW_MIN 0
+MNT1_YAW_MAX 0
+SERVO5_FUNCTION 7
+SERVO5_MIN 1000
+SERVO5_MAX 2000
+SERVO5_TRIM 2000
+SERVO5_REVERSED 0

@@ -1,0 +1,420 @@
+<?xml version="1.0"?>
+<!-- Genere par scripts/03_generer_sdf.py : ne pas modifier a la main (relancer regenerer.ps1). -->
+<sdf version="1.9">
+  <model name="sfika7_olpha">
+    <!-- Sfika 7 pouces (SfikAI) - Olpha : camera sur servo, module BME688 (non simule). Repere : x avant, y gauche, z haut ; origine = centre des 4 vis du stack, dessus de la plaque inferieure. -->
+    <link name="base_link">
+      <inertial>
+        <pose>-0.00021 -0.000563 0.025659 0 0 0</pose>
+        <mass>1.0429496</mass>
+        <inertia><ixx>4.053898e-03</ixx><ixy>3.630187e-06</ixy><ixz>1.209656e-04</ixz><iyy>4.001936e-03</iyy><iyz>-3.144796e-05</iyz><izz>4.795181e-03</izz></inertia>
+      </inertial>
+      <visual name="base_link_alu">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/base_link_alu.stl</uri></mesh></geometry>
+        <material><ambient>0.75 0.77 0.8 1</ambient><diffuse>0.75 0.77 0.8 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="base_link_batt">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/base_link_batt.stl</uri></mesh></geometry>
+        <material><ambient>0.2 0.35 0.75 1</ambient><diffuse>0.2 0.35 0.75 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="base_link_brass">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/base_link_brass.stl</uri></mesh></geometry>
+        <material><ambient>0.8 0.63 0.15 1</ambient><diffuse>0.8 0.63 0.15 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="base_link_cable">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/base_link_cable.stl</uri></mesh></geometry>
+        <material><ambient>0.45 0.45 0.48 1</ambient><diffuse>0.45 0.45 0.48 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="base_link_carb">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/base_link_carb.stl</uri></mesh></geometry>
+        <material><ambient>0.13 0.13 0.13 1</ambient><diffuse>0.13 0.13 0.13 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="base_link_elec">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/base_link_elec.stl</uri></mesh></geometry>
+        <material><ambient>0.15 0.55 0.4 1</ambient><diffuse>0.15 0.55 0.4 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="base_link_mod">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/base_link_mod.stl</uri></mesh></geometry>
+        <material><ambient>0.55 0.4 0.8 1</ambient><diffuse>0.55 0.4 0.8 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="base_link_mot">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/base_link_mot.stl</uri></mesh></geometry>
+        <material><ambient>0.35 0.35 0.38 1</ambient><diffuse>0.35 0.35 0.38 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="base_link_nylon">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/base_link_nylon.stl</uri></mesh></geometry>
+        <material><ambient>0.93 0.93 0.88 1</ambient><diffuse>0.93 0.93 0.88 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="base_link_petg">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/base_link_petg.stl</uri></mesh></geometry>
+        <material><ambient>0.95 0.55 0.1 1</ambient><diffuse>0.95 0.55 0.1 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="base_link_pi">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/base_link_pi.stl</uri></mesh></geometry>
+        <material><ambient>0.1 0.45 0.2 1</ambient><diffuse>0.1 0.45 0.2 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="base_link_steel">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/base_link_steel.stl</uri></mesh></geometry>
+        <material><ambient>0.55 0.55 0.58 1</ambient><diffuse>0.55 0.55 0.58 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="base_link_strap">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/base_link_strap.stl</uri></mesh></geometry>
+        <material><ambient>0.85 0.25 0.22 1</ambient><diffuse>0.85 0.25 0.22 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <collision name="chassis"><pose>0 0 0.0125 0 0 0</pose><geometry><box><size>0.169 0.0467 0.03</size></box></geometry></collision>
+      <collision name="batterie"><pose>0 0 0.062 0 0 0</pose><geometry><box><size>0.074 0.044 0.065</size></box></geometry></collision>
+      <collision name="ventre"><pose>0 0 -0.03085 0 0 0</pose><geometry><box><size>0.091 0.062 0.0257</size></box></geometry></collision>
+      <collision name="gps"><pose>-0.068 0 0.1016 0 0 0</pose><geometry><box><size>0.021 0.021 0.008</size></box></geometry></collision>
+      <collision name="bras_0"><pose>0.05444 -0.06177 0.0025 0 0 -0.864703</pose><geometry><box><size>0.14681 0.02 0.005</size></box></geometry></collision>
+      <collision name="pied_0"><pose>0.0728 -0.08869 -0.0425 0 0 -0.864703</pose><geometry><box><size>0.02 0.009 0.085</size></box></geometry></collision>
+      <collision name="bras_3"><pose>-0.05444 -0.06177 0.0025 0 0 -2.276889</pose><geometry><box><size>0.14681 0.02 0.005</size></box></geometry></collision>
+      <collision name="pied_3"><pose>-0.07813 -0.08415 -0.0425 0 0 -2.276889</pose><geometry><box><size>0.02 0.009 0.085</size></box></geometry></collision>
+      <collision name="bras_2"><pose>0.05444 0.06177 0.0025 0 0 0.864703</pose><geometry><box><size>0.14681 0.02 0.005</size></box></geometry></collision>
+      <collision name="pied_2"><pose>0.07813 0.08415 -0.0425 0 0 0.864703</pose><geometry><box><size>0.02 0.009 0.085</size></box></geometry></collision>
+      <collision name="bras_1"><pose>-0.05444 0.06177 0.0025 0 0 -4.006296</pose><geometry><box><size>0.14681 0.02 0.005</size></box></geometry></collision>
+      <collision name="pied_1"><pose>-0.0728 0.08869 -0.0425 0 0 -4.006296</pose><geometry><box><size>0.02 0.009 0.085</size></box></geometry></collision>
+      <sensor name="imu_sensor" type="imu">
+        <pose degrees="true">0 0 0.0202 180 0 0</pose>
+        <always_on>1</always_on>
+        <update_rate>1000</update_rate>
+      </sensor>
+    </link>
+    <link name="rotor_0">
+      <pose>0.096875 -0.11153 0.0284 0 0 0</pose>
+      <inertial>
+        <pose>0 0 -0.008028 0 0 0</pose>
+        <mass>0.0316548</mass>
+        <inertia><ixx>1.311028e-05</ixx><ixy>-9.862149e-21</ixy><ixz>-3.400796e-21</ixz><iyy>1.311028e-05</iyy><iyz>-1.626623e-20</iyz><izz>2.218886e-05</izz></inertia>
+      </inertial>
+      <visual name="rotor_0_mot">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/rotor_0_mot.stl</uri></mesh></geometry>
+        <material><ambient>0.35 0.35 0.38 1</ambient><diffuse>0.35 0.35 0.38 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="rotor_0_prop">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/rotor_0_prop.stl</uri></mesh></geometry>
+        <material><ambient>0.75 0.75 0.78 1</ambient><diffuse>0.75 0.75 0.78 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="rotor_0_steel">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/rotor_0_steel.stl</uri></mesh></geometry>
+        <material><ambient>0.55 0.55 0.58 1</ambient><diffuse>0.55 0.55 0.58 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <collision name="disque"><geometry><cylinder><radius>0.0889</radius><length>0.0067</length></cylinder></geometry></collision>
+    </link>
+    <joint name="rotor_0_joint" type="revolute">
+      <parent>base_link</parent><child>rotor_0</child>
+      <axis><xyz>0 0 1</xyz><limit><lower>-1e16</lower><upper>1e16</upper></limit><dynamics><damping>0</damping></dynamics></axis>
+    </joint>
+    <link name="rotor_1">
+      <pose>-0.096875 0.11153 0.0284 0 0 0</pose>
+      <inertial>
+        <pose>0 0 -0.008028 0 0 0</pose>
+        <mass>0.0316548</mass>
+        <inertia><ixx>1.311028e-05</ixx><ixy>9.415630e-21</ixy><ixz>3.256892e-21</ixz><iyy>1.311028e-05</iyy><iyz>1.049078e-20</iyz><izz>2.218886e-05</izz></inertia>
+      </inertial>
+      <visual name="rotor_1_mot">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/rotor_1_mot.stl</uri></mesh></geometry>
+        <material><ambient>0.35 0.35 0.38 1</ambient><diffuse>0.35 0.35 0.38 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="rotor_1_prop">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/rotor_1_prop.stl</uri></mesh></geometry>
+        <material><ambient>0.75 0.75 0.78 1</ambient><diffuse>0.75 0.75 0.78 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="rotor_1_steel">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/rotor_1_steel.stl</uri></mesh></geometry>
+        <material><ambient>0.55 0.55 0.58 1</ambient><diffuse>0.55 0.55 0.58 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <collision name="disque"><geometry><cylinder><radius>0.0889</radius><length>0.0067</length></cylinder></geometry></collision>
+    </link>
+    <joint name="rotor_1_joint" type="revolute">
+      <parent>base_link</parent><child>rotor_1</child>
+      <axis><xyz>0 0 1</xyz><limit><lower>-1e16</lower><upper>1e16</upper></limit><dynamics><damping>0</damping></dynamics></axis>
+    </joint>
+    <link name="rotor_2">
+      <pose>0.096875 0.11153 0.0284 0 0 0</pose>
+      <inertial>
+        <pose>0 0 -0.008028 0 0 0</pose>
+        <mass>0.0316548</mass>
+        <inertia><ixx>1.311028e-05</ixx><ixy>-1.010304e-20</ixy><ixz>-3.906123e-21</ixz><iyy>1.311028e-05</iyy><iyz>1.027431e-20</iyz><izz>2.218886e-05</izz></inertia>
+      </inertial>
+      <visual name="rotor_2_mot">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/rotor_2_mot.stl</uri></mesh></geometry>
+        <material><ambient>0.35 0.35 0.38 1</ambient><diffuse>0.35 0.35 0.38 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="rotor_2_prop">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/rotor_2_prop.stl</uri></mesh></geometry>
+        <material><ambient>0.75 0.75 0.78 1</ambient><diffuse>0.75 0.75 0.78 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="rotor_2_steel">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/rotor_2_steel.stl</uri></mesh></geometry>
+        <material><ambient>0.55 0.55 0.58 1</ambient><diffuse>0.55 0.55 0.58 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <collision name="disque"><geometry><cylinder><radius>0.0889</radius><length>0.0067</length></cylinder></geometry></collision>
+    </link>
+    <joint name="rotor_2_joint" type="revolute">
+      <parent>base_link</parent><child>rotor_2</child>
+      <axis><xyz>0 0 1</xyz><limit><lower>-1e16</lower><upper>1e16</upper></limit><dynamics><damping>0</damping></dynamics></axis>
+    </joint>
+    <link name="rotor_3">
+      <pose>-0.096875 -0.11153 0.0284 0 0 0</pose>
+      <inertial>
+        <pose>0 0 -0.008028 0 0 0</pose>
+        <mass>0.0316548</mass>
+        <inertia><ixx>1.311028e-05</ixx><ixy>9.321791e-21</ixy><ixz>3.033231e-21</ixz><iyy>1.311028e-05</iyy><iyz>-1.535069e-20</iyz><izz>2.218886e-05</izz></inertia>
+      </inertial>
+      <visual name="rotor_3_mot">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/rotor_3_mot.stl</uri></mesh></geometry>
+        <material><ambient>0.35 0.35 0.38 1</ambient><diffuse>0.35 0.35 0.38 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="rotor_3_prop">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/rotor_3_prop.stl</uri></mesh></geometry>
+        <material><ambient>0.75 0.75 0.78 1</ambient><diffuse>0.75 0.75 0.78 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="rotor_3_steel">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/rotor_3_steel.stl</uri></mesh></geometry>
+        <material><ambient>0.55 0.55 0.58 1</ambient><diffuse>0.55 0.55 0.58 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <collision name="disque"><geometry><cylinder><radius>0.0889</radius><length>0.0067</length></cylinder></geometry></collision>
+    </link>
+    <joint name="rotor_3_joint" type="revolute">
+      <parent>base_link</parent><child>rotor_3</child>
+      <axis><xyz>0 0 1</xyz><limit><lower>-1e16</lower><upper>1e16</upper></limit><dynamics><damping>0</damping></dynamics></axis>
+    </joint>
+    <link name="cam_head">
+      <pose>0.07 0 -0.024 0 0 0</pose>
+      <inertial>
+        <pose>0.016427 0.004337 0.001193 0 0 0</pose>
+        <mass>0.0091637</mass>
+        <inertia><ixx>1.152673e-06</ixx><ixy>4.003512e-07</ixy><ixz>-2.444183e-08</ixz><iyy>8.640409e-07</iyy><iyz>4.742264e-08</iyz><izz>1.428108e-06</izz></inertia>
+      </inertial>
+      <visual name="cam_head_elec">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/cam_head_elec.stl</uri></mesh></geometry>
+        <material><ambient>0.15 0.55 0.4 1</ambient><diffuse>0.15 0.55 0.4 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="cam_head_nylon">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/cam_head_nylon.stl</uri></mesh></geometry>
+        <material><ambient>0.93 0.93 0.88 1</ambient><diffuse>0.93 0.93 0.88 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="cam_head_petg">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/cam_head_petg.stl</uri></mesh></geometry>
+        <material><ambient>0.95 0.55 0.1 1</ambient><diffuse>0.95 0.55 0.1 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <visual name="cam_head_steel">
+        <geometry><mesh><uri>model://sfika7_olpha/meshes/cam_head_steel.stl</uri></mesh></geometry>
+        <material><ambient>0.55 0.55 0.58 1</ambient><diffuse>0.55 0.55 0.58 1</diffuse><specular>0.1 0.1 0.1 1</specular></material>
+      </visual>
+      <collision name="tete"><pose>0.01095 0.00225 0 0 0 0</pose><geometry><box><size>0.0339 0.0325 0.026</size></box></geometry></collision>
+      <sensor name="camera" type="camera">
+        <pose>0.0279 0 0 0 0 0</pose>
+        <topic>sfika7_olpha/camera/image</topic>
+        <gz_frame_id>sfika7_olpha/camera</gz_frame_id>
+        <camera>
+          <horizontal_fov>0.9338</horizontal_fov>
+          <image><width>640</width><height>480</height><format>R8G8B8</format></image>
+          <clip><near>0.05</near><far>300</far></clip>
+        </camera>
+        <always_on>1</always_on>
+        <update_rate>30</update_rate>
+      </sensor>
+    </link>
+    <joint name="cam_tilt_joint" type="revolute">
+      <!-- 0 = camera horizontale vers l'avant, +1,5708 = verticale vers le bas -->
+      <parent>base_link</parent><child>cam_head</child>
+      <!-- amortissement = couple / vitesse du servo : a couple maximal, l'articulation tourne a la vitesse du SG90 -->
+      <axis><xyz>0 1 0</xyz><limit><lower>0</lower><upper>1.5708</upper><effort>0.1765</effort><velocity>10.472</velocity></limit>
+        <dynamics><damping>0.01686</damping></dynamics></axis>
+    </joint>
+    <plugin filename="gz-sim-lift-drag-system" name="gz::sim::systems::LiftDrag">
+      <a0>0.23793</a0><alpha_stall>1.4</alpha_stall><cla>2.2137</cla><cda>0.4672</cda><cma>0</cma>
+      <cla_stall>0</cla_stall><cda_stall>0</cda_stall><cma_stall>0</cma_stall>
+      <area>0.0011576</area><air_density>1.225</air_density>
+      <cp>0.066675 0 0</cp><forward>0 1 0</forward><upward>0 0 1</upward>
+      <link_name>rotor_0</link_name>
+    </plugin>
+    <plugin filename="gz-sim-lift-drag-system" name="gz::sim::systems::LiftDrag">
+      <a0>0.23793</a0><alpha_stall>1.4</alpha_stall><cla>2.2137</cla><cda>0.4672</cda><cma>0</cma>
+      <cla_stall>0</cla_stall><cda_stall>0</cda_stall><cma_stall>0</cma_stall>
+      <area>0.0011576</area><air_density>1.225</air_density>
+      <cp>-0.033337 0.057742 0</cp><forward>-0.866025 -0.5 0</forward><upward>0 0 1</upward>
+      <link_name>rotor_0</link_name>
+    </plugin>
+    <plugin filename="gz-sim-lift-drag-system" name="gz::sim::systems::LiftDrag">
+      <a0>0.23793</a0><alpha_stall>1.4</alpha_stall><cla>2.2137</cla><cda>0.4672</cda><cma>0</cma>
+      <cla_stall>0</cla_stall><cda_stall>0</cda_stall><cma_stall>0</cma_stall>
+      <area>0.0011576</area><air_density>1.225</air_density>
+      <cp>-0.033338 -0.057742 0</cp><forward>0.866025 -0.5 0</forward><upward>0 0 1</upward>
+      <link_name>rotor_0</link_name>
+    </plugin>
+    <plugin filename="gz-sim-lift-drag-system" name="gz::sim::systems::LiftDrag">
+      <a0>0.23793</a0><alpha_stall>1.4</alpha_stall><cla>2.2137</cla><cda>0.4672</cda><cma>0</cma>
+      <cla_stall>0</cla_stall><cda_stall>0</cda_stall><cma_stall>0</cma_stall>
+      <area>0.0011576</area><air_density>1.225</air_density>
+      <cp>0.066675 0 0</cp><forward>0 1 0</forward><upward>0 0 1</upward>
+      <link_name>rotor_1</link_name>
+    </plugin>
+    <plugin filename="gz-sim-lift-drag-system" name="gz::sim::systems::LiftDrag">
+      <a0>0.23793</a0><alpha_stall>1.4</alpha_stall><cla>2.2137</cla><cda>0.4672</cda><cma>0</cma>
+      <cla_stall>0</cla_stall><cda_stall>0</cda_stall><cma_stall>0</cma_stall>
+      <area>0.0011576</area><air_density>1.225</air_density>
+      <cp>-0.033337 0.057742 0</cp><forward>-0.866025 -0.5 0</forward><upward>0 0 1</upward>
+      <link_name>rotor_1</link_name>
+    </plugin>
+    <plugin filename="gz-sim-lift-drag-system" name="gz::sim::systems::LiftDrag">
+      <a0>0.23793</a0><alpha_stall>1.4</alpha_stall><cla>2.2137</cla><cda>0.4672</cda><cma>0</cma>
+      <cla_stall>0</cla_stall><cda_stall>0</cda_stall><cma_stall>0</cma_stall>
+      <area>0.0011576</area><air_density>1.225</air_density>
+      <cp>-0.033338 -0.057742 0</cp><forward>0.866025 -0.5 0</forward><upward>0 0 1</upward>
+      <link_name>rotor_1</link_name>
+    </plugin>
+    <plugin filename="gz-sim-lift-drag-system" name="gz::sim::systems::LiftDrag">
+      <a0>0.23793</a0><alpha_stall>1.4</alpha_stall><cla>2.2137</cla><cda>0.4672</cda><cma>0</cma>
+      <cla_stall>0</cla_stall><cda_stall>0</cda_stall><cma_stall>0</cma_stall>
+      <area>0.0011576</area><air_density>1.225</air_density>
+      <cp>0.066675 0 0</cp><forward>0 -1 0</forward><upward>0 0 1</upward>
+      <link_name>rotor_2</link_name>
+    </plugin>
+    <plugin filename="gz-sim-lift-drag-system" name="gz::sim::systems::LiftDrag">
+      <a0>0.23793</a0><alpha_stall>1.4</alpha_stall><cla>2.2137</cla><cda>0.4672</cda><cma>0</cma>
+      <cla_stall>0</cla_stall><cda_stall>0</cda_stall><cma_stall>0</cma_stall>
+      <area>0.0011576</area><air_density>1.225</air_density>
+      <cp>-0.033337 0.057742 0</cp><forward>0.866025 0.5 0</forward><upward>0 0 1</upward>
+      <link_name>rotor_2</link_name>
+    </plugin>
+    <plugin filename="gz-sim-lift-drag-system" name="gz::sim::systems::LiftDrag">
+      <a0>0.23793</a0><alpha_stall>1.4</alpha_stall><cla>2.2137</cla><cda>0.4672</cda><cma>0</cma>
+      <cla_stall>0</cla_stall><cda_stall>0</cda_stall><cma_stall>0</cma_stall>
+      <area>0.0011576</area><air_density>1.225</air_density>
+      <cp>-0.033338 -0.057742 0</cp><forward>-0.866025 0.5 0</forward><upward>0 0 1</upward>
+      <link_name>rotor_2</link_name>
+    </plugin>
+    <plugin filename="gz-sim-lift-drag-system" name="gz::sim::systems::LiftDrag">
+      <a0>0.23793</a0><alpha_stall>1.4</alpha_stall><cla>2.2137</cla><cda>0.4672</cda><cma>0</cma>
+      <cla_stall>0</cla_stall><cda_stall>0</cda_stall><cma_stall>0</cma_stall>
+      <area>0.0011576</area><air_density>1.225</air_density>
+      <cp>0.066675 0 0</cp><forward>0 -1 0</forward><upward>0 0 1</upward>
+      <link_name>rotor_3</link_name>
+    </plugin>
+    <plugin filename="gz-sim-lift-drag-system" name="gz::sim::systems::LiftDrag">
+      <a0>0.23793</a0><alpha_stall>1.4</alpha_stall><cla>2.2137</cla><cda>0.4672</cda><cma>0</cma>
+      <cla_stall>0</cla_stall><cda_stall>0</cda_stall><cma_stall>0</cma_stall>
+      <area>0.0011576</area><air_density>1.225</air_density>
+      <cp>-0.033337 0.057742 0</cp><forward>0.866025 0.5 0</forward><upward>0 0 1</upward>
+      <link_name>rotor_3</link_name>
+    </plugin>
+    <plugin filename="gz-sim-lift-drag-system" name="gz::sim::systems::LiftDrag">
+      <a0>0.23793</a0><alpha_stall>1.4</alpha_stall><cla>2.2137</cla><cda>0.4672</cda><cma>0</cma>
+      <cla_stall>0</cla_stall><cda_stall>0</cda_stall><cma_stall>0</cma_stall>
+      <area>0.0011576</area><air_density>1.225</air_density>
+      <cp>-0.033338 -0.057742 0</cp><forward>-0.866025 0.5 0</forward><upward>0 0 1</upward>
+      <link_name>rotor_3</link_name>
+    </plugin>
+    <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+      <joint_name>cam_tilt_joint</joint_name>
+      <topic>/model/sfika7_olpha/joint/cam_tilt_joint/0/cmd_pos</topic>
+      <!-- asservissement en couple, borne au couple du SG90 ; le terme integral compense le poids de la tete -->
+      <p_gain>1</p_gain>
+      <i_gain>10</i_gain>
+      <d_gain>0</d_gain>
+      <i_max>0.02</i_max>
+      <i_min>-0.02</i_min>
+      <cmd_max>0.1765</cmd_max>
+      <cmd_min>-0.1765</cmd_min>
+      <initial_position>0</initial_position>
+    </plugin>
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher">
+      <topic>sfika7_olpha/joint_state</topic>
+    </plugin>
+    <plugin name="ArduPilotPlugin" filename="ArduPilotPlugin">
+      <fdm_addr>127.0.0.1</fdm_addr>
+      <fdm_port_in>9012</fdm_port_in>
+      <connectionTimeoutMaxCount>5</connectionTimeoutMaxCount>
+      <lock_step>1</lock_step>
+      <no_time_sync>1</no_time_sync>
+      <have_32_channels>0</have_32_channels>
+      <modelXYZToAirplaneXForwardZDown degrees="true">0 0 0 180 0 0</modelXYZToAirplaneXForwardZDown>
+      <gazeboXYZToNED degrees="true">0 0 0 180 0 90</gazeboXYZToNED>
+      <imuName>base_link::imu_sensor</imuName>
+      <!-- sortie 1 = moteur 1, antihoraire vu de dessus -->
+      <control channel="0">
+        <jointName>rotor_0_joint</jointName>
+        <useForce>1</useForce>
+        <multiplier>2791</multiplier>
+        <offset>0</offset>
+        <servo_min>1000</servo_min>
+        <servo_max>2000</servo_max>
+        <type>VELOCITY</type>
+        <p_gain>0.01</p_gain>
+        <i_gain>0</i_gain>
+        <d_gain>0</d_gain>
+        <i_max>0</i_max>
+        <i_min>0</i_min>
+        <cmd_max>0.3335</cmd_max>
+        <cmd_min>-0.3335</cmd_min>
+        <controlVelocitySlowdownSim>1</controlVelocitySlowdownSim>
+      </control>
+      <!-- sortie 2 = moteur 2, antihoraire vu de dessus -->
+      <control channel="1">
+        <jointName>rotor_1_joint</jointName>
+        <useForce>1</useForce>
+        <multiplier>2791</multiplier>
+        <offset>0</offset>
+        <servo_min>1000</servo_min>
+        <servo_max>2000</servo_max>
+        <type>VELOCITY</type>
+        <p_gain>0.01</p_gain>
+        <i_gain>0</i_gain>
+        <d_gain>0</d_gain>
+        <i_max>0</i_max>
+        <i_min>0</i_min>
+        <cmd_max>0.3335</cmd_max>
+        <cmd_min>-0.3335</cmd_min>
+        <controlVelocitySlowdownSim>1</controlVelocitySlowdownSim>
+      </control>
+      <!-- sortie 3 = moteur 3, horaire vu de dessus -->
+      <control channel="2">
+        <jointName>rotor_2_joint</jointName>
+        <useForce>1</useForce>
+        <multiplier>-2791</multiplier>
+        <offset>0</offset>
+        <servo_min>1000</servo_min>
+        <servo_max>2000</servo_max>
+        <type>VELOCITY</type>
+        <p_gain>0.01</p_gain>
+        <i_gain>0</i_gain>
+        <d_gain>0</d_gain>
+        <i_max>0</i_max>
+        <i_min>0</i_min>
+        <cmd_max>0.3335</cmd_max>
+        <cmd_min>-0.3335</cmd_min>
+        <controlVelocitySlowdownSim>1</controlVelocitySlowdownSim>
+      </control>
+      <!-- sortie 4 = moteur 4, horaire vu de dessus -->
+      <control channel="3">
+        <jointName>rotor_3_joint</jointName>
+        <useForce>1</useForce>
+        <multiplier>-2791</multiplier>
+        <offset>0</offset>
+        <servo_min>1000</servo_min>
+        <servo_max>2000</servo_max>
+        <type>VELOCITY</type>
+        <p_gain>0.01</p_gain>
+        <i_gain>0</i_gain>
+        <d_gain>0</d_gain>
+        <i_max>0</i_max>
+        <i_min>0</i_min>
+        <cmd_max>0.3335</cmd_max>
+        <cmd_min>-0.3335</cmd_min>
+        <controlVelocitySlowdownSim>1</controlVelocitySlowdownSim>
+      </control>
+      <!-- sortie 5 = servo de la camera : PWM 1000 = verticale (1,5708 rad), PWM 2000 = horizontale (0 rad) -->
+      <control channel="4">
+        <jointName>cam_tilt_joint</jointName>
+        <multiplier>-1.5708</multiplier>
+        <offset>-1</offset>
+        <servo_min>1000</servo_min>
+        <servo_max>2000</servo_max>
+        <type>COMMAND</type>
+        <cmd_topic>/model/sfika7_olpha/joint/cam_tilt_joint/0/cmd_pos</cmd_topic>
+      </control>
+    </plugin>
+  </model>
+</sdf>

@@ -1,0 +1,1127 @@
+{
+ "cfg": "olpha",
+ "genere_le": "2026-11-29 07:49",
+ "source": {
+  "script": "Sfika7p/v0.9/sfika7_v09.py",
+  "sha256": "0d5c4c4e682e",
+  "controles": "Sfika7p/v0.9/controles_v0.9.json"
+ },
+ "hypotheses": {
+  "part_tournante_moteur": 0.45
+ },
+ "controle": {
+  "masse_g": 1178.73,
+  "masse_json_g": 1178.7,
+  "masse_mass_report_g": 1178.7,
+  "cg_tete_dessin_mm": [
+   0.46,
+   0.47,
+   24.65
+  ],
+  "cg_json_mm": [
+   0.5,
+   0.5,
+   24.6
+  ],
+  "cg_mass_report_mm": [
+   0.5,
+   0.5,
+   24.6
+  ],
+  "cg_tete_0deg_mm": [
+   0.46,
+   0.49,
+   24.71
+  ],
+  "cg_mass_report_0deg_mm": [
+   0.5,
+   0.5,
+   24.7
+  ],
+  "pieces_en_ecart": [],
+  "pieces_sans_masse": [],
+  "masse_tete_g": 9.16,
+  "inertie_totale_cg_kgm2": {
+   "ixx": 0.005706760613029836,
+   "iyy": 0.005335760337903504,
+   "izz": 0.007717128958907035
+  }
+ },
+ "links": {
+  "base_link": {
+   "origin": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "mass": 1.0429496,
+   "cg": [
+    -0.0002099,
+    -0.0005634,
+    0.025659
+   ],
+   "inertia": {
+    "ixx": 0.00405389807295473,
+    "iyy": 0.004001935626510023,
+    "izz": 0.004795181167323112,
+    "ixy": 3.63018716362639e-06,
+    "ixz": 0.00012096562420415751,
+    "iyz": -3.1447962705159215e-05
+   },
+   "visuals": [
+    {
+     "file": "base_link_alu.stl",
+     "couleur": [
+      0.75,
+      0.77,
+      0.8
+     ],
+     "triangles": 352
+    },
+    {
+     "file": "base_link_batt.stl",
+     "couleur": [
+      0.2,
+      0.35,
+      0.75
+     ],
+     "triangles": 24
+    },
+    {
+     "file": "base_link_brass.stl",
+     "couleur": [
+      0.8,
+      0.63,
+      0.15
+     ],
+     "triangles": 1072
+    },
+    {
+     "file": "base_link_cable.stl",
+     "couleur": [
+      0.45,
+      0.45,
+      0.48
+     ],
+     "triangles": 10406
+    },
+    {
+     "file": "base_link_carb.stl",
+     "couleur": [
+      0.13,
+      0.13,
+      0.13
+     ],
+     "triangles": 5868
+    },
+    {
+     "file": "base_link_elec.stl",
+     "couleur": [
+      0.15,
+      0.55,
+      0.4
+     ],
+     "triangles": 1580
+    },
+    {
+     "file": "base_link_mod.stl",
+     "couleur": [
+      0.55,
+      0.4,
+      0.8
+     ],
+     "triangles": 12
+    },
+    {
+     "file": "base_link_mot.stl",
+     "couleur": [
+      0.35,
+      0.35,
+      0.38
+     ],
+     "triangles": 480
+    },
+    {
+     "file": "base_link_nylon.stl",
+     "couleur": [
+      0.93,
+      0.93,
+      0.88
+     ],
+     "triangles": 704
+    },
+    {
+     "file": "base_link_petg.stl",
+     "couleur": [
+      0.95,
+      0.55,
+      0.1
+     ],
+     "triangles": 4832
+    },
+    {
+     "file": "base_link_pi.stl",
+     "couleur": [
+      0.1,
+      0.45,
+      0.2
+     ],
+     "triangles": 976
+    },
+    {
+     "file": "base_link_steel.stl",
+     "couleur": [
+      0.55,
+      0.55,
+      0.58
+     ],
+     "triangles": 5540
+    },
+    {
+     "file": "base_link_strap.stl",
+     "couleur": [
+      0.85,
+      0.25,
+      0.22
+     ],
+     "triangles": 160
+    }
+   ]
+  },
+  "cam_head": {
+   "origin": [
+    0.07,
+    -0.0,
+    -0.024
+   ],
+   "mass": 0.0091637,
+   "cg": [
+    0.0164268,
+    0.004337,
+    0.0011932
+   ],
+   "inertia": {
+    "ixx": 1.1526731878192488e-06,
+    "iyy": 8.640409225987114e-07,
+    "izz": 1.4281081805965583e-06,
+    "ixy": 4.0035117459838423e-07,
+    "ixz": -2.4441828468712944e-08,
+    "iyz": 4.742263944833482e-08
+   },
+   "visuals": [
+    {
+     "file": "cam_head_elec.stl",
+     "couleur": [
+      0.15,
+      0.55,
+      0.4
+     ],
+     "triangles": 560
+    },
+    {
+     "file": "cam_head_nylon.stl",
+     "couleur": [
+      0.93,
+      0.93,
+      0.88
+     ],
+     "triangles": 352
+    },
+    {
+     "file": "cam_head_petg.stl",
+     "couleur": [
+      0.95,
+      0.55,
+      0.1
+     ],
+     "triangles": 904
+    },
+    {
+     "file": "cam_head_steel.stl",
+     "couleur": [
+      0.55,
+      0.55,
+      0.58
+     ],
+     "triangles": 1220
+    }
+   ]
+  },
+  "rotor_0": {
+   "origin": [
+    0.096875,
+    -0.11153,
+    0.0284
+   ],
+   "mass": 0.0316548,
+   "cg": [
+    0.0,
+    -0.0,
+    -0.0080277
+   ],
+   "inertia": {
+    "ixx": 1.3110278498677954e-05,
+    "iyy": 1.3110278498678073e-05,
+    "izz": 2.218885956173122e-05,
+    "ixy": -9.862148748423508e-21,
+    "ixz": -3.400796194945948e-21,
+    "iyz": -1.6266234220497785e-20
+   },
+   "visuals": [
+    {
+     "file": "rotor_0_mot.stl",
+     "couleur": [
+      0.35,
+      0.35,
+      0.38
+     ],
+     "triangles": 236
+    },
+    {
+     "file": "rotor_0_prop.stl",
+     "couleur": [
+      0.75,
+      0.75,
+      0.78
+     ],
+     "triangles": 280
+    },
+    {
+     "file": "rotor_0_steel.stl",
+     "couleur": [
+      0.55,
+      0.55,
+      0.58
+     ],
+     "triangles": 88
+    }
+   ],
+   "spin": 1
+  },
+  "rotor_3": {
+   "origin": [
+    -0.096875,
+    -0.11153,
+    0.0284
+   ],
+   "mass": 0.0316548,
+   "cg": [
+    0.0,
+    -0.0,
+    -0.0080277
+   ],
+   "inertia": {
+    "ixx": 1.3110278498677953e-05,
+    "iyy": 1.311027849867807e-05,
+    "izz": 2.2188859561731225e-05,
+    "ixy": 9.321790582628137e-21,
+    "ixz": 3.03323075011852e-21,
+    "iyz": -1.5350693666106442e-20
+   },
+   "visuals": [
+    {
+     "file": "rotor_3_mot.stl",
+     "couleur": [
+      0.35,
+      0.35,
+      0.38
+     ],
+     "triangles": 236
+    },
+    {
+     "file": "rotor_3_prop.stl",
+     "couleur": [
+      0.75,
+      0.75,
+      0.78
+     ],
+     "triangles": 268
+    },
+    {
+     "file": "rotor_3_steel.stl",
+     "couleur": [
+      0.55,
+      0.55,
+      0.58
+     ],
+     "triangles": 88
+    }
+   ],
+   "spin": -1
+  },
+  "rotor_2": {
+   "origin": [
+    0.096875,
+    0.11153,
+    0.0284
+   ],
+   "mass": 0.0316548,
+   "cg": [
+    0.0,
+    -0.0,
+    -0.0080277
+   ],
+   "inertia": {
+    "ixx": 1.311027849867802e-05,
+    "iyy": 1.311027849867807e-05,
+    "izz": 2.218885956173108e-05,
+    "ixy": -1.0103036660374128e-20,
+    "ixz": -3.9061232441107e-21,
+    "iyz": 1.0274313719682914e-20
+   },
+   "visuals": [
+    {
+     "file": "rotor_2_mot.stl",
+     "couleur": [
+      0.35,
+      0.35,
+      0.38
+     ],
+     "triangles": 236
+    },
+    {
+     "file": "rotor_2_prop.stl",
+     "couleur": [
+      0.75,
+      0.75,
+      0.78
+     ],
+     "triangles": 268
+    },
+    {
+     "file": "rotor_2_steel.stl",
+     "couleur": [
+      0.55,
+      0.55,
+      0.58
+     ],
+     "triangles": 88
+    }
+   ],
+   "spin": -1
+  },
+  "rotor_1": {
+   "origin": [
+    -0.096875,
+    0.11153,
+    0.0284
+   ],
+   "mass": 0.0316548,
+   "cg": [
+    0.0,
+    -0.0,
+    -0.0080277
+   ],
+   "inertia": {
+    "ixx": 1.311027849867802e-05,
+    "iyy": 1.3110278498678071e-05,
+    "izz": 2.218885956173107e-05,
+    "ixy": 9.415630239598245e-21,
+    "ixz": 3.256891766105381e-21,
+    "iyz": 1.0490782140738491e-20
+   },
+   "visuals": [
+    {
+     "file": "rotor_1_mot.stl",
+     "couleur": [
+      0.35,
+      0.35,
+      0.38
+     ],
+     "triangles": 236
+    },
+    {
+     "file": "rotor_1_prop.stl",
+     "couleur": [
+      0.75,
+      0.75,
+      0.78
+     ],
+     "triangles": 276
+    },
+    {
+     "file": "rotor_1_steel.stl",
+     "couleur": [
+      0.55,
+      0.55,
+      0.58
+     ],
+     "triangles": 88
+    }
+   ],
+   "spin": 1
+  }
+ },
+ "collisions": {
+  "base_link": [
+   {
+    "name": "chassis",
+    "size": [
+     0.169,
+     0.0467,
+     0.03
+    ],
+    "pose": [
+     0.0,
+     -0.0,
+     0.0125,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "name": "batterie",
+    "size": [
+     0.074,
+     0.044,
+     0.065
+    ],
+    "pose": [
+     0.0,
+     -0.0,
+     0.062,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "name": "ventre",
+    "size": [
+     0.091,
+     0.062,
+     0.0257
+    ],
+    "pose": [
+     0.0,
+     -0.0,
+     -0.03085,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "name": "gps",
+    "size": [
+     0.021,
+     0.021,
+     0.008
+    ],
+    "pose": [
+     -0.068,
+     -0.0,
+     0.1016,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "name": "bras_0",
+    "size": [
+     0.14681,
+     0.02,
+     0.005
+    ],
+    "pose": [
+     0.05444,
+     -0.06177,
+     0.0025,
+     0.0,
+     0.0,
+     -0.864703
+    ]
+   },
+   {
+    "name": "pied_0",
+    "size": [
+     0.02,
+     0.009,
+     0.085
+    ],
+    "pose": [
+     0.0728,
+     -0.08869,
+     -0.0425,
+     0.0,
+     0.0,
+     -0.864703
+    ]
+   },
+   {
+    "name": "bras_3",
+    "size": [
+     0.14681,
+     0.02,
+     0.005
+    ],
+    "pose": [
+     -0.05444,
+     -0.06177,
+     0.0025,
+     0.0,
+     0.0,
+     -2.276889
+    ]
+   },
+   {
+    "name": "pied_3",
+    "size": [
+     0.02,
+     0.009,
+     0.085
+    ],
+    "pose": [
+     -0.07813,
+     -0.08415,
+     -0.0425,
+     0.0,
+     0.0,
+     -2.276889
+    ]
+   },
+   {
+    "name": "bras_2",
+    "size": [
+     0.14681,
+     0.02,
+     0.005
+    ],
+    "pose": [
+     0.05444,
+     0.06177,
+     0.0025,
+     0.0,
+     0.0,
+     0.864703
+    ]
+   },
+   {
+    "name": "pied_2",
+    "size": [
+     0.02,
+     0.009,
+     0.085
+    ],
+    "pose": [
+     0.07813,
+     0.08415,
+     -0.0425,
+     0.0,
+     0.0,
+     0.864703
+    ]
+   },
+   {
+    "name": "bras_1",
+    "size": [
+     0.14681,
+     0.02,
+     0.005
+    ],
+    "pose": [
+     -0.05444,
+     0.06177,
+     0.0025,
+     0.0,
+     0.0,
+     -4.006296
+    ]
+   },
+   {
+    "name": "pied_1",
+    "size": [
+     0.02,
+     0.009,
+     0.085
+    ],
+    "pose": [
+     -0.0728,
+     0.08869,
+     -0.0425,
+     0.0,
+     0.0,
+     -4.006296
+    ]
+   }
+  ],
+  "cam_head": [
+   {
+    "name": "tete",
+    "size": [
+     0.0339,
+     0.0325,
+     0.026
+    ],
+    "pose": [
+     0.01095,
+     0.00225,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ]
+ },
+ "frames": {
+  "pivot": [
+   0.07,
+   -0.0,
+   -0.024
+  ],
+  "camera": [
+   0.0279,
+   -0.0,
+   0.0
+  ],
+  "sol_z": -0.085,
+  "tilt_dessin_deg": 30.0,
+  "imu": [
+   0.0,
+   -0.0,
+   0.0202
+  ]
+ },
+ "helice": {
+  "rayon": 0.0889,
+  "pales": 3,
+  "aire_pale_m2": 0.0011576,
+  "z_plan": 0.0284
+ },
+ "pieces": [
+  [
+   "Chassis_plaque_inferieure",
+   "base_link",
+   28.0
+  ],
+  [
+   "Chassis_bras_x4",
+   "base_link",
+   52.0
+  ],
+  [
+   "Chassis_plaque_renfort",
+   "base_link",
+   6.0
+  ],
+  [
+   "Chassis_entretoises",
+   "base_link",
+   10.5
+  ],
+  [
+   "Chassis_plaque_superieure",
+   "base_link",
+   20.0
+  ],
+  [
+   "Moteurs_x4[0] part tournante",
+   "rotor_0",
+   21.15
+  ],
+  [
+   "Moteurs_x4[0] part fixe",
+   "base_link",
+   25.85
+  ],
+  [
+   "Moteurs_x4[3] part tournante",
+   "rotor_3",
+   21.15
+  ],
+  [
+   "Moteurs_x4[3] part fixe",
+   "base_link",
+   25.85
+  ],
+  [
+   "Moteurs_x4[2] part tournante",
+   "rotor_2",
+   21.15
+  ],
+  [
+   "Moteurs_x4[2] part fixe",
+   "base_link",
+   25.85
+  ],
+  [
+   "Moteurs_x4[1] part tournante",
+   "rotor_1",
+   21.15
+  ],
+  [
+   "Moteurs_x4[1] part fixe",
+   "base_link",
+   25.85
+  ],
+  [
+   "Helices_x4[0]",
+   "rotor_0",
+   9.1
+  ],
+  [
+   "Helices_x4[3]",
+   "rotor_3",
+   9.1
+  ],
+  [
+   "Helices_x4[2]",
+   "rotor_2",
+   9.1
+  ],
+  [
+   "Helices_x4[1]",
+   "rotor_1",
+   9.1
+  ],
+  [
+   "ESC_4en1_55A",
+   "base_link",
+   14.0
+  ],
+  [
+   "Controleur_H743",
+   "base_link",
+   10.0
+  ],
+  [
+   "Amortisseurs_stack_x8",
+   "base_link",
+   1.6
+  ],
+  [
+   "Condensateur_ESC",
+   "base_link",
+   4.0
+  ],
+  [
+   "Convertisseur_5V",
+   "base_link",
+   9.0
+  ],
+  [
+   "Recepteur_ELRS",
+   "base_link",
+   2.0
+  ],
+  [
+   "Balise_Zephyr",
+   "base_link",
+   9.0
+  ],
+  [
+   "Batterie_6S1P",
+   "base_link",
+   434.0
+  ],
+  [
+   "Tapis_batterie",
+   "base_link",
+   5.0
+  ],
+  [
+   "Sangles_batterie_x2",
+   "base_link",
+   12.0
+  ],
+  [
+   "Prise_XT60",
+   "base_link",
+   4.0
+  ],
+  [
+   "Prise_equilibrage",
+   "base_link",
+   0.0
+  ],
+  [
+   "Fiche_USB_controleur",
+   "base_link",
+   0.0
+  ],
+  [
+   "GPS_M100",
+   "base_link",
+   9.7
+  ],
+  [
+   "Raspberry_Pi5",
+   "base_link",
+   46.3
+  ],
+  [
+   "Active_Cooler",
+   "base_link",
+   25.0
+  ],
+  [
+   "AI_HAT",
+   "base_link",
+   20.0
+  ],
+  [
+   "Fiche_GPIO",
+   "base_link",
+   0.0
+  ],
+  [
+   "Fiche_UART_Pi",
+   "base_link",
+   0.3
+  ],
+  [
+   "Servo_SG90",
+   "base_link",
+   8.0
+  ],
+  [
+   "Palonnier_servo",
+   "cam_head",
+   1.0
+  ],
+  [
+   "Camera_OV5647",
+   "cam_head",
+   3.0
+  ],
+  [
+   "Carte_BME688",
+   "base_link",
+   5.8
+  ],
+  [
+   "Plateau_Pi",
+   "base_link",
+   43.219
+  ],
+  [
+   "Pieds_x4",
+   "base_link",
+   46.864
+  ],
+  [
+   "Mat_GPS",
+   "base_link",
+   7.921
+  ],
+  [
+   "Equerre_camera",
+   "cam_head",
+   2.815
+  ],
+  [
+   "Carter_ventral",
+   "base_link",
+   4.732
+  ],
+  [
+   "Traineau_module",
+   "base_link",
+   6.824
+  ],
+  [
+   "Vis_chassis_M3x6_dessous",
+   "base_link",
+   2.654
+  ],
+  [
+   "Vis_chassis_M3x6_dessus",
+   "base_link",
+   1.327
+  ],
+  [
+   "Vis_moteurs_M3x8",
+   "base_link",
+   16.055
+  ],
+  [
+   "Ecrous_helices_M5[0]",
+   "rotor_0",
+   1.405
+  ],
+  [
+   "Ecrous_helices_M5[3]",
+   "rotor_3",
+   1.405
+  ],
+  [
+   "Ecrous_helices_M5[2]",
+   "rotor_2",
+   1.405
+  ],
+  [
+   "Ecrous_helices_M5[1]",
+   "rotor_1",
+   1.405
+  ],
+  [
+   "Vis_stack_M3x35",
+   "base_link",
+   10.006
+  ],
+  [
+   "Entretoises_alu_M3x6_taraudees",
+   "base_link",
+   1.24
+  ],
+  [
+   "Ecrous_M3_bas_contre-ecrous",
+   "base_link",
+   1.081
+  ],
+  [
+   "Entretoises_nylon_M3x4_stack",
+   "base_link",
+   0.352
+  ],
+  [
+   "Ecrous_M3_haut_stack",
+   "base_link",
+   1.442
+  ],
+  [
+   "Vis_M2.5x5_plateau",
+   "base_link",
+   1.62
+  ],
+  [
+   "Entretoises_M2.5x10_FF",
+   "base_link",
+   5.692
+  ],
+  [
+   "Entretoises_M2.5x16_MF",
+   "base_link",
+   10.109
+  ],
+  [
+   "Entretoises_nylon_M2.5x3_carter",
+   "base_link",
+   0.174
+  ],
+  [
+   "Vis_M2.5x10_Pi_carter",
+   "base_link",
+   2.39
+  ],
+  [
+   "Vis_mat_M3x10",
+   "base_link",
+   2.229
+  ],
+  [
+   "Vis_servo_2x6",
+   "base_link",
+   0.527
+  ],
+  [
+   "Vis_palonnier_2x6",
+   "cam_head",
+   0.264
+  ],
+  [
+   "Vis_equerre_palonnier_1.4x5",
+   "cam_head",
+   0.196
+  ],
+  [
+   "Vis_camera_M2x8",
+   "cam_head",
+   1.252
+  ],
+  [
+   "Entretoises_nylon_M2x2_camera",
+   "cam_head",
+   0.099
+  ],
+  [
+   "Ecrous_camera_M2",
+   "cam_head",
+   0.538
+  ],
+  [
+   "Insert_M3_verrou",
+   "base_link",
+   0.266
+  ],
+  [
+   "Vis_verrou_M3x12",
+   "base_link",
+   1.225
+  ],
+  [
+   "Cable_batterie_14AWG",
+   "base_link",
+   7.0
+  ],
+  [
+   "Cable_GPS",
+   "base_link",
+   0.0
+  ],
+  [
+   "Cable_recepteur",
+   "base_link",
+   0.5
+  ],
+  [
+   "Fils_alim_GPIO_Pi",
+   "base_link",
+   4.0
+  ],
+  [
+   "Cable_UART_Pi",
+   "base_link",
+   1.5
+  ],
+  [
+   "Cable_alim_convertisseur",
+   "base_link",
+   1.5
+  ],
+  [
+   "Cable_balise",
+   "base_link",
+   1.5
+  ],
+  [
+   "Cable_servo",
+   "base_link",
+   0.0
+  ],
+  [
+   "Nappe_camera",
+   "base_link",
+   3.0
+  ],
+  [
+   "Fils_I2C_module",
+   "base_link",
+   2.0
+  ],
+  [
+   "Fils_moteurs_x4",
+   "base_link",
+   0.0
+  ],
+  [
+   "Colliers_pieds_x8",
+   "base_link",
+   4.0
+  ],
+  [
+   "Colliers_mat_x2",
+   "base_link",
+   0.4
+  ],
+  [
+   "Faisceau controleur-ESC, soudure, gaine, colliers divers",
+   "base_link",
+   10.0
+  ]
+ ],
+ "triangles": 37430
+}

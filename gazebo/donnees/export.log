@@ -1,0 +1,16 @@
+source : Sfika7p/v0.9\sfika7_v09.py (sha256 0d5c4c4e682e)
+[reco] masse 1178.0 g (controles 1178.0) | CG tete au dessin [0.22, 1.46, 24.53] (controles [0.2, 1.5, 24.5]) | tete 20.6 g | 37200 triangles | pieces en ecart : 0
+   base_link   1030.83 g  cg [-0.1, 0.0, 26.2] mm  12 maillages
+   cam_head      20.58 g  cg [20.4, -14.7, 0.5] mm  5 maillages
+   rotor_0       31.65 g  cg [0.0, -0.0, -8.0] mm  3 maillages
+   rotor_1       31.65 g  cg [0.0, -0.0, -8.0] mm  3 maillages
+   rotor_2       31.65 g  cg [0.0, -0.0, -8.0] mm  3 maillages
+   rotor_3       31.65 g  cg [0.0, -0.0, -8.0] mm  3 maillages
+[olpha] masse 1178.7 g (controles 1178.7) | CG tete au dessin [0.46, 0.47, 24.65] (controles [0.5, 0.5, 24.6]) | tete 9.2 g | 37430 triangles | pieces en ecart : 0
+   base_link   1042.95 g  cg [-0.2, -0.6, 25.7] mm  13 maillages
+   cam_head       9.16 g  cg [16.4, 4.3, 1.2] mm  4 maillages
+   rotor_0       31.65 g  cg [0.0, -0.0, -8.0] mm  3 maillages
+   rotor_1       31.65 g  cg [0.0, -0.0, -8.0] mm  3 maillages
+   rotor_2       31.65 g  cg [0.0, -0.0, -8.0] mm  3 maillages
+   rotor_3       31.65 g  cg [0.0, -0.0, -8.0] mm  3 maillages
+EXPORT_OK

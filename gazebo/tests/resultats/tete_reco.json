@@ -1,0 +1,139 @@
+{
+ "drone": "sfika7_reco",
+ "servo_et_telemetre": [
+  {
+   "consigne_deg": 0,
+   "angle_mesure_deg": -0.0,
+   "telemetre_attendu_m": null,
+   "cible": "hors portee",
+   "telemetre_mesure_m": null,
+   "dispersion_m": null,
+   "formule_15_sur_sin_m": null
+  },
+  {
+   "consigne_deg": 10,
+   "angle_mesure_deg": 10.08,
+   "telemetre_attendu_m": null,
+   "cible": "hors portee",
+   "telemetre_mesure_m": null,
+   "dispersion_m": null,
+   "formule_15_sur_sin_m": 86.38
+  },
+  {
+   "consigne_deg": 20,
+   "angle_mesure_deg": 19.98,
+   "telemetre_attendu_m": 43.78,
+   "cible": "sol",
+   "telemetre_mesure_m": 43.772,
+   "dispersion_m": 0.14,
+   "formule_15_sur_sin_m": 43.86,
+   "tolerance_m": 0.26
+  },
+  {
+   "consigne_deg": 30,
+   "angle_mesure_deg": 30.06,
+   "telemetre_attendu_m": 29.869,
+   "cible": "sol",
+   "telemetre_mesure_m": 29.893,
+   "dispersion_m": 0.121,
+   "formule_15_sur_sin_m": 30.0,
+   "tolerance_m": 0.14
+  },
+  {
+   "consigne_deg": 45,
+   "angle_mesure_deg": 45.0,
+   "telemetre_attendu_m": 21.149,
+   "cible": "sol",
+   "telemetre_mesure_m": 21.168,
+   "dispersion_m": 0.056,
+   "formule_15_sur_sin_m": 21.21,
+   "tolerance_m": 0.087
+  },
+  {
+   "consigne_deg": 60,
+   "angle_mesure_deg": 59.94,
+   "telemetre_attendu_m": 17.269,
+   "cible": "sol",
+   "telemetre_mesure_m": 17.272,
+   "dispersion_m": 0.058,
+   "formule_15_sur_sin_m": 17.32,
+   "tolerance_m": 0.067
+  },
+  {
+   "consigne_deg": 75,
+   "angle_mesure_deg": 74.97,
+   "telemetre_attendu_m": 15.472,
+   "cible": "sol",
+   "telemetre_mesure_m": 15.47,
+   "dispersion_m": 0.037,
+   "formule_15_sur_sin_m": 15.53,
+   "tolerance_m": 0.057
+  },
+  {
+   "consigne_deg": 90,
+   "angle_mesure_deg": 90.0,
+   "telemetre_attendu_m": 14.943,
+   "cible": "sol",
+   "telemetre_mesure_m": 14.941,
+   "dispersion_m": 0.036,
+   "formule_15_sur_sin_m": 15.0,
+   "tolerance_m": 0.05
+  }
+ ],
+ "servo_vitesse_deg_s": 600.0,
+ "facteur_temps_reel": 0.68,
+ "axe_camera_a_90deg": [
+  -0.0002,
+  0.0007,
+  -1.0
+ ],
+ "camera": {
+  "largeur": 640,
+  "hauteur": 480,
+  "pixels_aire": 1892,
+  "aire_attendue_px": [
+   320.1,
+   243.0
+  ],
+  "aire_vue_px": [
+   319.5,
+   243.0
+  ],
+  "largeur_aire_attendue_px": 42.5,
+  "largeur_aire_vue_px": 44
+ },
+ "topics_ros2": [
+  "/sfika7_reco/camera/camera_info",
+  "/sfika7_reco/camera/image",
+  "/sfika7_reco/joint_state",
+  "/sfika7_reco/tof/range",
+  "/sfika7_reco/tof/scan"
+ ],
+ "image_ros2_hz_horloge_reelle": 23.119,
+ "image_ros2_taille": [
+  "640",
+  "480"
+ ],
+ "joint_state_ros2": true,
+ "tof_range_ros2_m": 14.933113098144531,
+ "telemetre_sur_objet": {
+  "objet": "valise",
+  "hauteur_objet_m": 0.22,
+  "essais": [
+   {
+    "cible": "valise",
+    "attendu_m": 14.723,
+    "mesure_m": 14.723,
+    "dispersion_m": 0.044,
+    "ecart_au_centre_m": 0.011
+   }
+  ]
+ },
+ "pose_et_desarme": true,
+ "verdict": {
+  "servo": true,
+  "camera": true,
+  "telemetre": true,
+  "ros2": true
+ }
+}

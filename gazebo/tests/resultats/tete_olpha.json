@@ -1,0 +1,77 @@
+{
+ "drone": "sfika7_olpha",
+ "servo_et_telemetre": [
+  {
+   "consigne_deg": 0,
+   "angle_mesure_deg": -0.0
+  },
+  {
+   "consigne_deg": 10,
+   "angle_mesure_deg": 9.9
+  },
+  {
+   "consigne_deg": 20,
+   "angle_mesure_deg": 19.98
+  },
+  {
+   "consigne_deg": 30,
+   "angle_mesure_deg": 29.97
+  },
+  {
+   "consigne_deg": 45,
+   "angle_mesure_deg": 45.0
+  },
+  {
+   "consigne_deg": 60,
+   "angle_mesure_deg": 60.03
+  },
+  {
+   "consigne_deg": 75,
+   "angle_mesure_deg": 74.97
+  },
+  {
+   "consigne_deg": 90,
+   "angle_mesure_deg": 89.97
+  }
+ ],
+ "servo_vitesse_deg_s": 600.0,
+ "facteur_temps_reel": 0.91,
+ "axe_camera_a_90deg": [
+  0.0001,
+  0.0014,
+  -1.0
+ ],
+ "camera": {
+  "largeur": 640,
+  "hauteur": 480,
+  "pixels_aire": 1892,
+  "aire_attendue_px": [
+   319.4,
+   243.9
+  ],
+  "aire_vue_px": [
+   319.0,
+   243.5
+  ],
+  "largeur_aire_attendue_px": 42.5,
+  "largeur_aire_vue_px": 43
+ },
+ "topics_ros2": [
+  "/sfika7_olpha/camera/camera_info",
+  "/sfika7_olpha/camera/image",
+  "/sfika7_olpha/joint_state"
+ ],
+ "image_ros2_hz_horloge_reelle": 25.591,
+ "image_ros2_taille": [
+  "640",
+  "480"
+ ],
+ "joint_state_ros2": true,
+ "pose_et_desarme": true,
+ "verdict": {
+  "servo": true,
+  "camera": true,
+  "telemetre": null,
+  "ros2": true
+ }
+}
